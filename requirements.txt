@@ -1,0 +1,19 @@
+# CENG465 Machine Learning Toolkit Requirements
+# Install all packages: pip install -r requirements.txt
+
+# Core data science libraries
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# GUI (usually included with Python)
+# tkinter - comes with Python standard library
+
+
+python-docx>=0.8.11  # For report generation
